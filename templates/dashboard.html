@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM Dashboard</title>
+</head>
+<body>
+    <h2>ATM Dashboard</h2>
+
+    <p><strong>Balance:</strong> {{ balance }}</p>
+    <p style="color:green;">{{ message }}</p>
+
+    <form method="post">
+        <input type="number" name="amount" placeholder="Enter amount" required>
+        <br><br>
+        <button type="submit" name="action" value="deposit">Deposit</button>
+        <button type="submit" name="action" value="withdraw">Withdraw</button>
+    </form>
+</body>
+</html>
